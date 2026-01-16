@@ -1,0 +1,14 @@
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/bin/Debug/net10.0/MiniHttp
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/bin/Debug/net10.0/MiniHttp.deps.json
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/bin/Debug/net10.0/MiniHttp.runtimeconfig.json
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/bin/Debug/net10.0/MiniHttp.dll
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/bin/Debug/net10.0/MiniHttp.pdb
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/obj/Debug/net10.0/MiniHttp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/obj/Debug/net10.0/MiniHttp.AssemblyInfoInputs.cache
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/obj/Debug/net10.0/MiniHttp.AssemblyInfo.cs
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/obj/Debug/net10.0/MiniHttp.csproj.CoreCompileInputs.cache
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/obj/Debug/net10.0/MiniHttp.dll
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/obj/Debug/net10.0/refint/MiniHttp.dll
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/obj/Debug/net10.0/MiniHttp.pdb
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/obj/Debug/net10.0/MiniHttp.genruntimeconfig.cache
+/Users/raphaeldealmeida/Development/Microsoft_NET/MiniHttp/obj/Debug/net10.0/ref/MiniHttp.dll
